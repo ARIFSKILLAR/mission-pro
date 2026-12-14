@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Mission Pro</title>
+  <style>
+    :root {
+      --bg: #0e0f11;
+      --surface: #16181b;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #f2f3f5;
+      --text-2: #a4a8b0;
+      --text-3: #7a7f88;
+      --accent: #3fcf8e;
+      --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", Roboto, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      font-size: 15px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 0 24px; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 28px 0; border-bottom: 1px solid var(--border);
+    }
+    .brand { font-weight: 700; font-size: 17px; color: var(--text); }
+    nav { display: flex; gap: 18px; font-size: 14px; }
+    nav a { color: var(--text-2); }
+    main { padding: 40px 0 64px; }
+    h1 { font-size: 30px; font-weight: 700; margin-bottom: 6px; }
+    .updated { color: var(--text-3); font-size: 13px; margin-bottom: 32px; }
+    h2 { font-size: 18px; font-weight: 600; margin: 28px 0 10px; color: var(--text); }
+    p, li { color: var(--text-2); margin-bottom: 10px; }
+    ul { padding-left: 20px; }
+    code { background: var(--surface); padding: 2px 6px; border-radius: 5px; font-size: 13px; color: var(--text); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0 40px;
+      color: var(--text-3);
+      font-size: 13px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./index.html">Mission Pro</a>
+      <nav aria-label="Primary">
+        <a href="./index.html">Home</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: December 14, 2026</p>
+
+      <p>Mission Pro ("we", "our", or "the extension") respects your privacy. This Privacy Policy explains how Mission Pro handles your workspace data and optional Google Drive cloud backups.</p>
+
+      <h2>1. Local Data Storage</h2>
+      <p>By default, all data you create inside Mission Pro—including your YouTube and Instagram Reels targets, video titles, reference links, notes, uploaded thumbnails, and consistency tracker progress—is stored locally on your device using the browser's <code>chrome.storage.local</code> API.</p>
+
+      <h2>2. Optional Google Drive Cloud Backup</h2>
+      <p>If you choose to sign in with your Google account to back up and restore your workspace across devices, Mission Pro requests the following minimum OAuth 2.0 scopes:</p>
+      <ul>
+        <li><code>https://www.googleapis.com/auth/drive.appdata</code> — Allows Mission Pro to save and restore a single backup file (<code>mission-pro-backup.json</code>) inside its own hidden, private Google Drive App Data folder. Mission Pro <strong>cannot</strong> view, read, modify, or delete any of your other Google Drive files or folders.</li>
+        <li><code>https://www.googleapis.com/auth/userinfo.email</code> and <code>userinfo.profile</code> — Used solely to display your connected Google account name, email address, and profile photo inside the extension's Cloud Backup screen.</li>
+      </ul>
+
+      <h2>3. Token Security &amp; Zero External Servers</h2>
+      <p>Mission Pro communicates directly between your browser and Google's official APIs. We do not operate any external server that receives, stores, or inspects your workspace content, images, or Google OAuth tokens. Active OAuth access tokens are stored exclusively in browser session memory (<code>chrome.storage.session</code>) and are cleared automatically when your browser closes.</p>
+
+      <h2>4. Google API Services User Data Policy (Limited Use)</h2>
+      <p>Mission Pro's use and transfer of information received from Google APIs strictly adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+      <ul>
+        <li>We do not sell, rent, or transfer user data to third parties.</li>
+        <li>We do not use Google user data for serving advertisements, profiling, or training AI/ML models.</li>
+        <li>No human reads your data.</li>
+      </ul>
+
+      <h2>5. Your Controls &amp; Data Deletion</h2>
+      <ul>
+        <li><strong>Local data:</strong> You can reset individual platforms or delete all local data anytime from <em>Settings → Reset data</em> inside Mission Pro.</li>
+        <li><strong>Google Drive backup &amp; access:</strong> You can sign out inside Mission Pro's Google Drive modal at any time, or revoke Mission Pro's access and delete its App Data directly from your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a> and Google Drive Settings (<em>Manage Apps</em>).</li>
+      </ul>
+
+      <h2>6. Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy or your data, contact us at <a href="mailto:arifskillar@gmail.com">arifskillar@gmail.com</a>.</p>
+    </main>
+
+    <footer>
+      <span>© 2026 Mission Pro</span>
+      <a href="./terms.html">Terms of Service</a>
+    </footer>
+  </div>
+</body>
+</html>

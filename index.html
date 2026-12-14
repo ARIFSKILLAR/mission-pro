@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mission Pro — Turn Your Goals Into Reality</title>
+  <meta name="description" content="Mission Pro is a clean, full-page Chrome Extension workspace for content creators to plan YouTube videos and Instagram Reels, track streaks, and back up privately to Google Drive." />
+  <style>
+    :root {
+      --bg: #0e0f11;
+      --surface: #16181b;
+      --surface-2: #1d2024;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.16);
+      --text: #f2f3f5;
+      --text-2: #a4a8b0;
+      --text-3: #7a7f88;
+      --accent: #3fcf8e;
+      --accent-soft: rgba(63, 207, 142, 0.12);
+      --accent-line: rgba(63, 207, 142, 0.35);
+      --radius: 14px;
+      --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", Roboto, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      font-size: 15px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 28px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 18px; color: var(--text); }
+    .brand-dot {
+      width: 34px; height: 34px; border-radius: 10px;
+      background: var(--accent-soft); border: 1px solid var(--accent-line);
+      display: grid; place-items: center; color: var(--accent); font-weight: 800; font-size: 16px;
+    }
+    nav { display: flex; gap: 20px; font-size: 14px; }
+    nav a { color: var(--text-2); }
+    nav a:hover { color: var(--text); }
+    .hero { padding: 64px 0 48px; text-align: center; }
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-line);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 500;
+      margin-bottom: 18px;
+    }
+    h1 { font-size: clamp(30px, 5vw, 44px); font-weight: 700; letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 16px; }
+    .hero p { max-width: 640px; margin: 0 auto; color: var(--text-2); font-size: 16px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+      margin: 24px 0 48px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+    .card h2 { font-size: 16px; font-weight: 600; margin-bottom: 8px; }
+    .card p { color: var(--text-2); font-size: 14px; }
+    .privacy-box {
+      background: var(--surface);
+      border: 1px solid var(--accent-line);
+      border-radius: var(--radius);
+      padding: 28px;
+      margin-bottom: 56px;
+    }
+    .privacy-box h2 { font-size: 19px; margin-bottom: 10px; color: var(--accent); }
+    .privacy-box p { color: var(--text-2); margin-bottom: 10px; }
+    .privacy-box ul { padding-left: 20px; color: var(--text-2); }
+    .privacy-box li { margin: 6px 0; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 40px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--text-3);
+      font-size: 13px;
+    }
+    .footer-links { display: flex; gap: 18px; }
+    .footer-links a { color: var(--text-2); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./index.html">
+        <span class="brand-dot">M</span>
+        <span>Mission Pro</span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="./index.html">Home</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <span class="badge">Chrome Extension · Manifest V3</span>
+        <h1>Turn your goals into reality</h1>
+        <p>Mission Pro is a distraction-free workspace for content creators and entrepreneurs to plan YouTube videos and Instagram Reels, store thumbnails and research notes, track daily consistency streaks, and keep everything safely backed up in Google Drive.</p>
+      </section>
+
+      <section class="grid" aria-label="Features">
+        <article class="card">
+          <h2>YouTube &amp; Reels Planner</h2>
+          <p>Set platform targets, organize ideas with drag-and-drop 16:9 and 9:16 cards, attach thumbnails, reference links, and detailed notes, and mark items Done or Live.</p>
+        </article>
+        <article class="card">
+          <h2>30-Day Challenge &amp; Streak</h2>
+          <p>Track daily check-ins, consecutive work streaks, weekly YouTube upload goals, and monthly Reels targets from one focused dashboard.</p>
+        </article>
+        <article class="card">
+          <h2>Google Drive Cloud Backup</h2>
+          <p>Sign in with your Google account to back up all targets, notes, progress, and thumbnails privately to Google Drive and restore on any PC in one click.</p>
+        </article>
+      </section>
+
+      <section class="privacy-box">
+        <h2>How Google Drive Backup Protects Your Privacy</h2>
+        <p>Your creative research belongs strictly to you. Mission Pro is designed to work locally first, with optional private cloud backup directly to your own Google Drive account:</p>
+        <ul>
+          <li>Uses the isolated <code>drive.appdata</code> scope — Mission Pro can only access its own backup file and cannot see, read, or modify any of your other Google Drive files.</li>
+          <li>No external developer backend stores your data, notes, images, or OAuth tokens.</li>
+          <li>You can sign out, switch Google accounts, export a local JSON backup, or delete your data at any time.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <span>© 2026 Mission Pro · Support: <a href="mailto:arifskillar@gmail.com">arifskillar@gmail.com</a></span>
+      <div class="footer-links">
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
